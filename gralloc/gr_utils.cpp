@@ -32,6 +32,16 @@
  */
 
 #ifndef QMAA
+#ifndef DRM_FORMAT_MOD_QCOM_DX
+#define DRM_FORMAT_MOD_QCOM_DX fourcc_mod_code(QCOM, 0x2)
+#endif
+#ifndef DRM_FORMAT_MOD_QCOM_TIGHT
+#define DRM_FORMAT_MOD_QCOM_TIGHT fourcc_mod_code(QCOM, 0x4)
+#endif
+#ifndef DRM_FORMAT_MOD_QCOM_TILE
+#define DRM_FORMAT_MOD_QCOM_TILE fourcc_mod_code(QCOM, 0x10)
+#endif
+
 #include <display/media/mmm_color_fmt.h>
 #include <display/drm/sde_drm.h>
 #endif

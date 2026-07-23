@@ -60,6 +60,7 @@ cc_library_shared {
         "qti_display_kernel_headers",
         "device_kernel_headers",
         "libvmmem_headers",
+        "smmu_proxy_uapi_header",
     ],
     include_dirs: [
         "system/memory/libion/include",
